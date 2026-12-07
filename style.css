@@ -1,0 +1,100 @@
+
+body{ background-color: black;
+overflow-y: scroll;}
+
+.home-page {
+  text-align: center;
+  color: white;
+}
+.aboutme-page {
+text-align: center;
+ img {
+  float: right;
+  margin-left: 16px;
+  margin-bottom: 10px;
+}
+h2{
+  color: pink;
+  font:bold;
+  text-align: center;
+}
+.smart{
+  color:pink;
+  text-align: center;
+  margin-bottom: 10px;
+  
+}
+h1 {
+color:white;
+text-align: center;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+}
+
+.interest-page {
+text-align: center;
+ 
+h1{
+  color: white;
+  text-align: center;
+}
+p{
+  margin-top: 200px;
+ 
+  color: white;
+  text-align: center;
+  
+}
+  img {
+  float: right;
+  margin-left: 16px;
+  
+  margin-top: 0.5%;
+}
+}
+
+.contact-page {
+  color: white;
+  text-align: center;
+}
+/*pretty buttons */
+.fx-neon:hover {background-color: #ff7aed;}
+.fx-neon {
+  display: inline-block;
+  padding: 8px 16px;
+  color: #ff7aed;                
+  text-decoration: none;         
+  border: 2px solid #ff7aed;   
+  border-radius: 6px;            
+  background-color: transparent; 
+  transition: all 0.2s ease;     
+}
+
+
+.fx-neon:hover {
+  background-color: #ff7aed;
+  color: #000000;                
+  box-shadow: 0 0 10px #ff7aed;  
+}
+
+
+
+
+
+
+
+
+
+
+::-webkit-scrollbar {
+  width: 20px;
+}
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px pink;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: pink;
+  border-radius: 10px;
+}
